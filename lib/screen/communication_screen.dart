@@ -145,7 +145,7 @@ class _CommunicationScreenState extends State<CommunicationScreen> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
-                      Text('আসসালামু আলাইকুম! সম্মানিত পাঠক-পাঠিকা, আমি এই অ্যাপটি আপনাদের সেবায় তৈরি করেছি। আমি সর্বোচ্চ চেষ্টা করেছি নিরবচ্ছিন্ন সেবা দিতে। তারপরও যদি কোন সমস্যা আপনাদের চোখে পড়ে তাহলে অনুরোধ রইলো আমাকে জানাবেন।আমি সমাধান করার আপ্রাণ চেষ্টা করবো। ইনশাআল্লহ।',
+                      Text('আসসালামু আলাইকুম! সম্মানিত পাঠক-পাঠিকা! এই অ্যাপটি আপনাদের সেবায় তৈরি করা হয়েছে। যদি কোন সমস্যা আপনাদের চোখে পড়ে ,তাহলে অবহিত করার অনুরোধ রইলো। সমাধান করার যথাসাধ্য চেষ্টা করা হবে ইনশাআল্লহ।',
                         textAlign: TextAlign.justify,style: TextStyle(fontSize: 16.sp),),
                       SizedBox(height: 30,),
 

@@ -128,7 +128,7 @@ class _HomepageState extends State<Homepage> {
 
                 const SizedBox(height: 4),
                 const Text(
-                  'Version - 1.1.4',
+                  'Version - 1.1.5',
                   style: TextStyle(
                     fontSize: 12,
                     color: Colors.grey,
