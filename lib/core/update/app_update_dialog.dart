@@ -22,7 +22,7 @@ class AppUpdateDialog {
               if (!force)
                 TextButton(
                   onPressed: () => Navigator.of(dialogContext).pop(),
-                  child: const Text('পরে'),
+                  child: Text('পরে',style:TextStyle(color: Colors.black)),
                 ),
               ElevatedButton(
                 onPressed: () async {
@@ -37,7 +37,7 @@ class AppUpdateDialog {
                     mode: LaunchMode.externalApplication,
                   );
                 },
-                child: const Text('এখনই আপডেট করুন'),
+                child: const Text('এখনই আপডেট করুন',style:TextStyle(color: Colors.black)),
               ),
             ],
           ),
