@@ -36,7 +36,7 @@ android {
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
         targetSdk = 36
-        versionCode = 21  //Last update 1-12-2026
+        versionCode = 22  //Last update 1-12-2026
         versionName = "1.1.6"
 
     }
