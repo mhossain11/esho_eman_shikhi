@@ -126,14 +126,14 @@ class _HomepageState extends State<Homepage> {
                   isLandscape: isLandscape,
                 ),
 
-                const SizedBox(height: 4),
-                const Text(
-                  'Version - 1.1.5',
+              //  const SizedBox(height: 4),
+               /* const Text(
+                  'Version - 1.1.6',
                   style: TextStyle(
                     fontSize: 12,
                     color: Colors.grey,
                   ),
-                ),
+                ),*/
 
                 const SizedBox(height: 10),
               ],

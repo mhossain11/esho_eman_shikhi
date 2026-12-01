@@ -187,7 +187,16 @@ class _CommunicationScreenState extends State<CommunicationScreen> {
                               },
                               child: Image.asset('assets/icon/portfolio.png',width: 50,height: 45,)),
                         ],
-                      )
+                      ),
+
+                    /*  const SizedBox(height: 14),
+                       const Text(
+                  'Version - 1.1.6',
+                  style: TextStyle(
+                    fontSize: 12,
+                    color: Colors.grey,
+                  ),
+                ),*/
 
                     ],
                   ),
