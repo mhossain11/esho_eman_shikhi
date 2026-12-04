@@ -22,7 +22,7 @@ class BookmarkScreen extends StatelessWidget {
       backgroundColor: Colors.white,
       appBar: AppBar(title: const Text("বুকমার্ক"),centerTitle: true,),
       body: bookmarks.isEmpty
-          ? Center(child: Text("বইয়ের পৃষ্ঠা বুকমার্ক করা নেই।",style: TextStyle(fontSize: 20.sp),),)
+          ? Center(child: Text("বইয়ের পৃষ্ঠা বুকমার্ক করা নেই।",textAlign: TextAlign.center,style: TextStyle(fontSize: 20.sp),),)
           : ListView.builder(
         itemCount: bookmarks.length,
         itemBuilder: (context, index) {

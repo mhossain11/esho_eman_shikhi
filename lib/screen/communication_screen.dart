@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../widget/text.dart';
+
 class CommunicationScreen extends StatefulWidget {
   const CommunicationScreen({super.key});
 
@@ -145,8 +147,10 @@ class _CommunicationScreenState extends State<CommunicationScreen> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
-                      Text('আসসালামু আলাইকুম! সম্মানিত পাঠক-পাঠিকা! এই অ্যাপটি আপনাদের সেবায় তৈরি করা হয়েছে। যদি কোন সমস্যা আপনাদের চোখে পড়ে ,তাহলে অবহিত করার অনুরোধ রইলো। সমাধান করার যথাসাধ্য চেষ্টা করা হবে ইনশাআল্লহ।',
-                        textAlign: TextAlign.justify,style: TextStyle(fontSize: 16.sp),),
+                      Center(
+                        child: Text(  AppTexts.communication,
+                          textAlign: TextAlign.justify,style: TextStyle(fontSize: 14.sp),),
+                      ),
                       SizedBox(height: 30,),
 
                       SizedBox(height: 20,),
