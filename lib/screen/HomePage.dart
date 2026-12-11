@@ -49,9 +49,18 @@ class _HomepageState extends State<Homepage> {
       barrierDismissible: false,
       builder: (context) {
         return AlertDialog(
-          title: const Text(
-            'পরিমার্জিত সংস্করণ',
-            textAlign: TextAlign.center,
+          title: Column(
+            children: [
+               Text(
+                'পরিমার্জিত সংস্করণ',
+                textAlign: TextAlign.center,
+              ),
+               Text(
+                'দায়বদ্ধতা ও দায়মুক্তি!',
+                textAlign: TextAlign.center,
+                 style: TextStyle(fontSize: 15),
+              ),
+            ],
           ),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(15),
